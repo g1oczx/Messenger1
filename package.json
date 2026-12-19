@@ -1,0 +1,8 @@
+{
+  "name": "messenger",
+  "version": "1.0.0",
+  "description": "Мессенджер в стиле Telegram без внешних зависимостей",
+  "main": "server.js",
+  "scripts": { "start": "node server.js" },
+  "engines": { "node": ">=16" }
+}
